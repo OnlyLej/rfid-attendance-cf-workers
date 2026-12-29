@@ -15,6 +15,9 @@
 
 </div>
 
+> [!IMPORTANT]
+> **Archived.** This is now combined into [ridap-api](https://github.com/OnlyLej/ridap-api) and is kept for reference.
+
 > [!CAUTION]
 > Never commit `PAGE_TOKEN`, `APP_SECRET` or `BOT_SECRET`. Store them with `wrangler secret put`.
 
@@ -60,7 +63,7 @@ Student records live in Apps Script. D1 only holds AI question times and pending
 
 ```toml
 name = "rfid-attendance-cf-workers"
-main = "src/index.js"   # your Worker file
+main = "worker.js"
 compatibility_date = "2026-12-01"
 
 [vars]
@@ -96,7 +99,8 @@ Then:
 ## 🧩 The Ecosystem
 
 [![Portal](https://img.shields.io/badge/repo-Web_Portal-000000?style=for-the-badge&logo=nextdotjs)](https://github.com/OnlyLej/rfid-attendance-portal)
+[![API](https://img.shields.io/badge/repo-API-f38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://github.com/OnlyLej/ridap-api)
 [![PCB](https://img.shields.io/badge/repo-PCB-16a34a?style=for-the-badge&logo=kicad&logoColor=white)](https://github.com/OnlyLej/rfid-attendance-pcb)
 [![ESP32](https://img.shields.io/badge/repo-ESP32-e7352c?style=for-the-badge&logo=espressif&logoColor=white)](https://github.com/OnlyLej/rfid-attendance-esp)
-[![Bot](https://img.shields.io/badge/you_are_here-Messenger_Bot-f38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://github.com/OnlyLej/rfid-attendance-cf-workers)
-[![Script](https://img.shields.io/badge/repo-Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)](https://github.com/OnlyLej/rfid-attendance-gs)
+[![Bot](https://img.shields.io/badge/archived-Messenger_Bot-f38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://github.com/OnlyLej/rfid-attendance-cf-workers)
+[![Script](https://img.shields.io/badge/archived-Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)](https://github.com/OnlyLej/rfid-attendance-gs)
